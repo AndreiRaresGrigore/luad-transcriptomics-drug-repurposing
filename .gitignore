@@ -1,0 +1,11 @@
+# Raw and intermediate data (TCGA matrices are too large for git)
+data/
+*.rds
+*.RData
+*.Rhistory
+*.tsv.gz
+*.csv.gz
+
+# OS / editors
+.DS_Store
+.Rproj.user/
